@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://rajangupta-jarvis9.github.io/Study-and-fun/sitemap.xml
+Sitemap: https://rajangupta-jarvis9.github.io/Study-and-fun-/sitemap.xml
